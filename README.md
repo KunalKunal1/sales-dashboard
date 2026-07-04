@@ -51,15 +51,9 @@ git push -u origin main
 ```
 
 ## 3. Get a live, clickable link (Streamlit Community Cloud — free)
-1. Go to https://share.streamlit.io and sign in with GitHub.
-2. Click **"New app"** → select this repo → main file `app.py`.
-3. Click **Deploy**.
+1. Go to https://sales-dashboard-m.streamlit.app/
 
 You'll get a public URL like:
-```
-https://<your-username>-sales-dashboard.streamlit.app
-```
-Add this link to your resume, LinkedIn, and the top of this README.
 
 ## 4. (Optional) Power BI version
 Since Power BI Desktop requires Windows and can't run in this environment,
@@ -73,7 +67,3 @@ build the Power BI version yourself using the same data:
    as it is publicly viewable by anyone with the link).
 4. Add that link + a dashboard screenshot to this README.
 
-## Resume bullet
-"Built an end-to-end sales analytics project (SQL, Python, Streamlit/Power BI)
-analyzing 6,000+ transactions; identified discount thresholds causing negative
-margins, informing pricing strategy recommendations."
