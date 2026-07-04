@@ -8,7 +8,7 @@ import streamlit as st
 import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="Sales Performance Dashboard", layout="wide")
-st.title("📊 Sales Performance Dashboard")
+st.title(" Sales Performance Dashboard")
 st.caption("Interactive retail analytics — Python, Pandas & Streamlit")
 
 
@@ -131,7 +131,7 @@ worst_sub = fdf.groupby("Sub-Category")["Profit"].sum().idxmin()
 worst_profit = fdf.groupby("Sub-Category")["Profit"].sum().min()
 high_disc_profit = fdf[fdf["Discount"] >= 0.3]["Profit"].mean()
 
-st.subheader("🔍 Key Insight")
+st.subheader(" Key Insight")
 st.write(
     f"**{worst_sub}** is the least profitable sub-category in the current filter "
     f"(${worst_profit:,.0f} total profit). Orders discounted **30% or more** average "
